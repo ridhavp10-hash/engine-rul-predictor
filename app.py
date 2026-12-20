@@ -25,7 +25,7 @@ unit = st.sidebar.selectbox("Engine", sorted(data["unit"].unique()))
 eng = data[data["unit"] == unit].reset_index(drop=True)
 max_c = int(eng["cycle"].max())
 cycle = st.sidebar.slider("Flight cycle", int(eng["cycle"].min()), max_c, max_c)
-threshold = st.sidebar.slider("Service when predicted RUL <=", 5, 40, 15)
+threshold = st.sidebar.slider("Service when predicted RUL <=", 5, 60, 15)
 
 hist = eng[eng["cycle"] <= cycle]
 X = hist[f]
