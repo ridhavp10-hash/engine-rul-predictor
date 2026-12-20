@@ -1,4 +1,4 @@
-# engine-rul-predictor
+
 # Jet Engine Remaining Useful Life (RUL) Predictor
 
 Predicts how many flight cycles a jet engine has left before failure, with an uncertainty range and a service recommendation.
